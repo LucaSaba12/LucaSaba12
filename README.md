@@ -26,9 +26,8 @@ Navigating between secure code, medical software, and ethical hacking.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ### Specializations
-- 🏥 Medical software development & accreditation
-- 📋 FSE (Fascicolo Sanitario Elettronico) integration
-- 🔐 Regional healthcare systems compliance (GDPR)
+- 🏥 Medical software development & FSE (Fascicolo Sanitario Elettronico) integration
+- 🔐 UE systems compliance (GDPR)
 - 🤖 AI-assisted coding & automation
 - 🕵️ OSINT analysis & ethical hacking
 
